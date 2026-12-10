@@ -1,0 +1,67 @@
+# =============================================================================
+# Disease-state & competitive-landscape knowledge base: Type 2 Diabetes
+# -----------------------------------------------------------------------------
+# Used by csp.clinical.plausibility to sanity-check data and results.
+#
+# IMPORTANT: Benchmark ranges below are ILLUSTRATIVE placeholders that reflect
+# the general order of magnitude reported for each drug class as add-on to
+# metformin at ~24-26 weeks. Before use on a real study, the project
+# statistician / medical lead must replace them with values sourced from a
+# current systematic literature review or network meta-analysis, and record
+# each source in `source` with a date.
+# =============================================================================
+disease: Type 2 Diabetes Mellitus
+last_reviewed: "2026-11-30"
+reviewed_by: "TBD (project statistician + medical monitor)"
+
+# Hard physiological limits: values outside are almost certainly data errors.
+physiological_limits:
+  HBA1C: {unit: "%", min: 3.5, max: 18.0}
+  FPG:   {unit: "mg/dL", min: 30, max: 600}
+
+# Protocol inclusion criteria to cross-check against baseline data.
+inclusion_criteria:
+  HBA1C: {min: 7.0, max: 10.5}
+  AGE:   {min: 18, max: 80}
+
+# Changes larger than this between baseline and any visit warrant a query.
+max_abs_change:
+  HBA1C: 4.0
+  FPG: 200
+
+# Expected placebo (on background metformin) change at the primary timepoint.
+expected_placebo_response:
+  HBA1C: {min: -0.5, max: 0.3}
+  FPG:   {min: -20, max: 15}
+
+# Placebo-adjusted change in HbA1c (%), add-on to metformin, ~24-26 weeks.
+competitive_landscape:
+  endpoint: HBA1C
+  direction: lower_is_better
+  plausible_effect_range: {min: -2.8, max: 0.2}
+  minimal_clinically_important_difference: -0.3
+  target_product_profile:
+    base_case: -0.6
+    upside: -1.0
+  benchmarks:
+    - {class: DPP-4 inhibitors,          min: -0.8, max: -0.5, source: "TBD - SLR"}
+    - {class: SGLT2 inhibitors,          min: -0.9, max: -0.5, source: "TBD - SLR"}
+    - {class: GLP-1 receptor agonists,   min: -1.6, max: -0.8, source: "TBD - SLR"}
+    - {class: Dual GIP/GLP-1 receptor agonists, min: -2.4, max: -1.5, source: "TBD - SLR"}
+
+# Adverse events of special interest and the mechanism classes for which an
+# elevated rate is mechanistically expected. `background_rate_max` is the
+# upper bound of what would be unremarkable in a placebo arm (proportion).
+aesi:
+  - term: Hypoglycaemia
+    background_rate_max: 0.05
+    expected_with: [Sulfonylureas, Insulin]
+  - term: Genital infection fungal
+    background_rate_max: 0.02
+    expected_with: [SGLT2 inhibitors]
+  - term: Urinary tract infection
+    background_rate_max: 0.06
+    expected_with: [SGLT2 inhibitors]
+  - term: Nausea
+    background_rate_max: 0.05
+    expected_with: [GLP-1 receptor agonists, Dual GIP/GLP-1 receptor agonists]

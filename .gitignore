@@ -1,0 +1,29 @@
+# Generated data & outputs (never commit patient-level data)
+data/
+outputs/
+*.sqlite
+*.sas7bdat
+*.xpt
+*.parquet
+
+# Python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+.ruff_cache/
+.mypy_cache/
+.venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+R/cspR/*.tar.gz
+R/cspR.Rcheck/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

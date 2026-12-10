@@ -1,0 +1,4 @@
+Treatment,N,LS Mean (SE),Difference vs Placebo (95% CI),p-value,Adjusted p-value
+Placebo,115,-0.32 (0.041),,,
+DRUG-X 5 mg,117,-0.80 (0.041),"-0.48 (-0.59, -0.36)",<0.0001,<0.0001
+DRUG-X 10 mg,113,-1.11 (0.042),"-0.79 (-0.90, -0.67)",<0.0001,<0.0001

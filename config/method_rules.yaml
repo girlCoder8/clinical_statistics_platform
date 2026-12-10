@@ -1,0 +1,199 @@
+# =============================================================================
+# Statistical method selection knowledge base
+# -----------------------------------------------------------------------------
+# Read by csp.methods.selector (Python) and cspR::select_method (R).
+# Rules are evaluated in priority order (lower = first). The first rule whose
+# `when` block fully matches supplies the primary method; all other matching
+# rules contribute sensitivity / supportive options. `modifiers` add advice
+# that layers on top of any primary method (e.g., non-inferiority).
+#
+# Condition keys (all optional in `when`):
+#   endpoint_type: continuous | binary | time_to_event | count | ordinal
+#   design: parallel | crossover | single_arm | cluster
+#   repeated_measures, normal, small_sample, stratified, rare_events,
+#   proportional_hazards, overdispersed : true | false
+# =============================================================================
+rules:
+  - id: CONT-MMRM
+    priority: 10
+    when: {endpoint_type: continuous, design: parallel, repeated_measures: true}
+    method: Mixed model for repeated measures (MMRM), unstructured covariance, REML
+    estimate: Difference in LS mean change from baseline at target visit
+    r_implementation: "mmrm::mmrm() (Kenward-Roger df) or nlme::gls(corSymm + varIdent)"
+    python_implementation: "csp.stats.mmrm.fit_mmrm()"
+    assumptions:
+      - Missing at random (MAR) conditional on observed outcomes and covariates
+      - Approximately normal residuals
+      - Unstructured covariance converges; otherwise fall back Toeplitz -> AR(1) -> CS (pre-specify order)
+    sensitivity:
+      - Reference-based multiple imputation (jump-to-reference / copy-reference) for MNAR
+      - Delta-adjusted tipping-point analysis
+      - ANCOVA at target visit on observed cases
+    references:
+      - "ICH E9(R1) Addendum on Estimands and Sensitivity Analysis (2019)"
+      - "Mallinckrodt CH et al. Drug Inf J 2008;42:303-319"
+
+  - id: CONT-ANCOVA
+    priority: 20
+    when: {endpoint_type: continuous, design: parallel, repeated_measures: false, normal: true}
+    method: ANCOVA adjusting for baseline value and stratification factors
+    estimate: Difference in LS means with 95% CI
+    r_implementation: "stats::lm() + emmeans::emmeans()"
+    python_implementation: "csp.stats.ancova.fit_ancova()"
+    assumptions:
+      - Linearity of baseline-outcome relationship
+      - Homogeneity of regression slopes across arms (check treatment x baseline interaction)
+      - Approximately normal residuals, homoscedasticity
+    sensitivity:
+      - Multiple imputation under MAR for missing outcomes
+      - Robust (sandwich) standard errors (HC3)
+    references:
+      - "EMA Guideline on adjustment for baseline covariates in clinical trials (EMA/CHMP/295050/2013)"
+      - "FDA Guidance: Adjusting for Covariates in Randomized Clinical Trials (2023)"
+
+  - id: CONT-NONPARAM
+    priority: 30
+    when: {endpoint_type: continuous, normal: false}
+    method: Wilcoxon rank-sum test (van Elteren if stratified) with Hodges-Lehmann shift estimate
+    estimate: Hodges-Lehmann median difference with exact/asymptotic CI
+    r_implementation: "stats::wilcox.test(conf.int = TRUE); sanon::sanon() for van Elteren"
+    python_implementation: "scipy.stats.mannwhitneyu()"
+    assumptions: [Similar distribution shape across arms for a location-shift interpretation]
+    sensitivity: [Rank ANCOVA, Transformation (log) with ANCOVA]
+    references: ["Hollander M, Wolfe DA. Nonparametric Statistical Methods"]
+
+  - id: CONT-CROSSOVER
+    priority: 15
+    when: {endpoint_type: continuous, design: crossover}
+    method: Linear mixed model with sequence, period, treatment fixed effects and subject random effect
+    estimate: Within-subject treatment difference (or ratio of geometric means for log-scale PK)
+    r_implementation: "lme4::lmer() / nlme::lme()"
+    python_implementation: "statsmodels.formula.api.mixedlm()"
+    assumptions: [No carry-over (adequate washout), Period effects modelled]
+    sensitivity: [Analysis of first period only]
+    references: ["Senn S. Cross-over Trials in Clinical Research"]
+
+  - id: BIN-EXACT
+    priority: 35
+    when: {endpoint_type: binary, rare_events: true}
+    method: Fisher's exact test; exact or Firth-penalised logistic regression
+    estimate: Odds ratio / risk difference with exact (Clopper-Pearson based) CI
+    r_implementation: "stats::fisher.test(); logistf::logistf()"
+    python_implementation: "scipy.stats.fisher_exact()"
+    assumptions: [Independent observations]
+    sensitivity: [Miettinen-Nurminen CI for risk difference]
+    references: ["Firth D. Biometrika 1993;80:27-38"]
+
+  - id: BIN-CMH
+    priority: 40
+    when: {endpoint_type: binary, stratified: true}
+    method: Cochran-Mantel-Haenszel test stratified by randomisation factors; logistic regression with covariates
+    estimate: MH common odds ratio / MH risk difference; adjusted OR from logistic model
+    r_implementation: "stats::mantelhaen.test(); stats::glm(family = binomial)"
+    python_implementation: "statsmodels StratifiedTable; csp.stats.binary.fit_logistic()"
+    assumptions: [Homogeneity of OR across strata (Breslow-Day)]
+    sensitivity: [Non-responder vs multiple imputation for missing responses, Tipping point]
+    references: ["Agresti A. Categorical Data Analysis"]
+
+  - id: BIN-LOGISTIC
+    priority: 45
+    when: {endpoint_type: binary}
+    method: Logistic regression adjusting for baseline covariates
+    estimate: Adjusted odds ratio with Wald 95% CI; marginal risk difference (g-computation) recommended
+    r_implementation: "stats::glm(family = binomial); beeca for marginal effects"
+    python_implementation: "csp.stats.binary.fit_logistic()"
+    assumptions: [Linearity on logit scale for continuous covariates, Adequate events per parameter (>=10)]
+    sensitivity: [Unadjusted chi-square, Exact methods if sparse]
+    references: ["FDA Guidance: Adjusting for Covariates in Randomized Clinical Trials (2023)"]
+
+  - id: TTE-NONPH
+    priority: 48
+    when: {endpoint_type: time_to_event, proportional_hazards: false}
+    method: Restricted mean survival time (RMST) difference; MaxCombo weighted log-rank
+    estimate: RMST difference at pre-specified tau
+    r_implementation: "survRM2::rmst2(); nph::logrank.maxtest()"
+    python_implementation: "lifelines.utils.restricted_mean_survival_time()"
+    assumptions: [Pre-specified truncation time tau]
+    sensitivity: [Piecewise hazard ratios]
+    references: ["Uno H et al. J Clin Oncol 2014;32:2380-2385"]
+
+  - id: TTE-COX
+    priority: 50
+    when: {endpoint_type: time_to_event}
+    method: Stratified log-rank test; stratified Cox proportional hazards model; Kaplan-Meier estimates
+    estimate: Hazard ratio with 95% CI; KM median with Brookmeyer-Crowley CI
+    r_implementation: "survival::coxph(); survival::survfit(); survival::survdiff()"
+    python_implementation: "csp.stats.survival.fit_cox_km()"
+    assumptions:
+      - Proportional hazards (Schoenfeld residuals, log-minus-log plots)
+      - Non-informative censoring
+    sensitivity: [Unstratified analysis, Censoring-pattern sensitivity (e.g., discontinuation as event)]
+    references: ["Collett D. Modelling Survival Data in Medical Research"]
+
+  - id: COUNT-NB
+    priority: 60
+    when: {endpoint_type: count, overdispersed: true}
+    method: Negative binomial regression with log(exposure) offset
+    estimate: Rate ratio with 95% CI
+    r_implementation: "MASS::glm.nb()"
+    python_implementation: "statsmodels.discrete.count_model / NegativeBinomial"
+    assumptions: [Gamma-distributed heterogeneity, Correct exposure time]
+    sensitivity: [Poisson with robust SE, Multiple imputation for early withdrawal]
+    references: ["Keene ON et al. Pharm Stat 2007;6:89-97"]
+
+  - id: COUNT-POISSON
+    priority: 65
+    when: {endpoint_type: count}
+    method: Poisson regression with log(exposure) offset (check dispersion)
+    estimate: Rate ratio with 95% CI
+    r_implementation: "stats::glm(family = poisson)"
+    python_implementation: "statsmodels GLM(family=Poisson)"
+    assumptions: [Mean equals variance (test overdispersion)]
+    sensitivity: [Negative binomial regression]
+    references: ["Cameron AC, Trivedi PK. Regression Analysis of Count Data"]
+
+  - id: ORD-PO
+    priority: 70
+    when: {endpoint_type: ordinal}
+    method: Proportional odds (cumulative logit) model
+    estimate: Common odds ratio
+    r_implementation: "MASS::polr(); ordinal::clm()"
+    python_implementation: "statsmodels.miscmodels.ordinal_model.OrderedModel"
+    assumptions: [Proportional odds (Brant test)]
+    sensitivity: [Wilcoxon / win ratio]
+    references: ["McCullagh P. JRSS-B 1980;42:109-142"]
+
+  - id: SINGLE-ARM-BIN
+    priority: 5
+    when: {endpoint_type: binary, design: single_arm}
+    method: Exact binomial test with Clopper-Pearson CI against historical control rate; Simon two-stage if interim
+    estimate: Response rate with exact 95% CI
+    r_implementation: "stats::binom.test(); clinfun::ph2simon()"
+    python_implementation: "scipy.stats.binomtest()"
+    assumptions: [Robust justification of historical control rate]
+    sensitivity: [Bayesian beta-binomial with skeptical prior]
+    references: ["Simon R. Control Clin Trials 1989;10:1-10"]
+
+modifiers:
+  noninferiority:
+    advice:
+      - Compare the two-sided 95% CI bound to the pre-specified NI margin (justify via M1/M2)
+      - Run both FAS and PPS; conclusions should agree
+      - Assay sensitivity and constancy assumptions must be documented
+    references: ["FDA Guidance: Non-Inferiority Clinical Trials to Establish Effectiveness (2016)"]
+  small_sample:
+    advice:
+      - Prefer exact or permutation methods; Kenward-Roger df for mixed models
+      - Avoid asymptotic Wald CIs for proportions near 0/1
+    references: ["Kenward MG, Roger JH. Biometrics 1997;53:983-997"]
+  cluster:
+    advice:
+      - Account for intra-cluster correlation (GEE or mixed model with cluster random effect)
+      - Inflate sample size by design effect 1 + (m - 1) * ICC
+    references: ["Donner A, Klar N. Design and Analysis of Cluster Randomization Trials"]
+
+estimand_prompts:
+  - "Population: who is the target of the treatment effect?"
+  - "Variable: what endpoint, measured when?"
+  - "Intercurrent events: how are discontinuation, rescue, death, switching handled (treatment policy, hypothetical, composite, while-on-treatment, principal stratum)?"
+  - "Population-level summary: difference in means, odds ratio, hazard ratio, RMST difference?"

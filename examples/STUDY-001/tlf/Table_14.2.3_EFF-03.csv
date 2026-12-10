@@ -1,0 +1,4 @@
+Treatment,Responders n/N (%),Odds Ratio (95% CI),p-value,Adjusted p-value
+Placebo,6/120 (5.0%),,,
+DRUG-X 5 mg,22/120 (18.3%),"7.79 (2.65, 22.90)",0.0002,0.0002
+DRUG-X 10 mg,34/117 (29.1%),"32.26 (10.32, 100.86)",<0.0001,<0.0001

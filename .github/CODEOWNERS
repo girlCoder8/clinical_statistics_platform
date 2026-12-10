@@ -1,0 +1,7 @@
+# Replace team handles with your organization's GitHub teams.
+# SAP and disease-state knowledge require statistician sign-off.
+/config/sap/              @your-org/biostatistics-leads
+/config/disease_states/   @your-org/biostatistics-leads @your-org/medical-affairs
+/config/method_rules.yaml @your-org/biostatistics-leads
+/python/src/csp/stats/    @your-org/biostatistics
+/R/cspR/                  @your-org/stat-programming-qc

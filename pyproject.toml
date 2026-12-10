@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csp"
+version = "1.0.0"
+description = "Clinical Statistics Platform: SAP execution, reporting DB, double-programming QC and peer review for clinical trials"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "statsmodels>=0.14",
+  "pydantic>=2.5",
+  "pyyaml>=6.0",
+  "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-cov>=4.1", "ruff>=0.4", "mypy>=1.8", "pre-commit>=3.5", "pandas-stubs", "types-PyYAML"]
+
+[project.scripts]
+csp = "csp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python/src"]
+
+[tool.pytest.ini_options]
+testpaths = ["python/tests"]
+addopts = "-ra --strict-markers"
+markers = ["integration: end-to-end tests that build the reporting DB", "r: tests that require Rscript"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+src = ["python/src", "python/tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "BLE", "N"]
+ignore = ["S101", "S603", "S607", "N803", "N806", "N802", "E741"]
+
+[tool.coverage.run]
+source = ["csp"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true

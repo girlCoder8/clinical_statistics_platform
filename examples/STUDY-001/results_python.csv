@@ -1,0 +1,598 @@
+analysis_id,group,parameter,statistic,value
+EFF-01,Placebo,N_SUBJECTS,n,115
+EFF-01,DRUG-X 5 mg,N_SUBJECTS,n,117
+EFF-01,DRUG-X 10 mg,N_SUBJECTS,n,113
+EFF-01,Placebo @ Week 6,LSMEAN,estimate,-0.13114526154284
+EFF-01,Placebo @ Week 6,LSMEAN,se,0.0324112542048278
+EFF-01,Placebo @ Week 6,LSMEAN,lcl,-0.194729034136303
+EFF-01,Placebo @ Week 6,LSMEAN,ucl,-0.0675614889493775
+EFF-01,DRUG-X 5 mg @ Week 6,LSMEAN,estimate,-0.511288537256114
+EFF-01,DRUG-X 5 mg @ Week 6,LSMEAN,se,0.0320561093239647
+EFF-01,DRUG-X 5 mg @ Week 6,LSMEAN,lcl,-0.574175593480632
+EFF-01,DRUG-X 5 mg @ Week 6,LSMEAN,ucl,-0.448401481031595
+EFF-01,DRUG-X 10 mg @ Week 6,LSMEAN,estimate,-0.714010652860141
+EFF-01,DRUG-X 10 mg @ Week 6,LSMEAN,se,0.0329593733651344
+EFF-01,DRUG-X 10 mg @ Week 6,LSMEAN,lcl,-0.778669715037364
+EFF-01,DRUG-X 10 mg @ Week 6,LSMEAN,ucl,-0.649351590682918
+EFF-01,Placebo @ Week 12,LSMEAN,estimate,-0.215493456862935
+EFF-01,Placebo @ Week 12,LSMEAN,se,0.0363815245248235
+EFF-01,Placebo @ Week 12,LSMEAN,lcl,-0.286866029098826
+EFF-01,Placebo @ Week 12,LSMEAN,ucl,-0.144120884627045
+EFF-01,DRUG-X 5 mg @ Week 12,LSMEAN,estimate,-0.693561173428783
+EFF-01,DRUG-X 5 mg @ Week 12,LSMEAN,se,0.0357390751275004
+EFF-01,DRUG-X 5 mg @ Week 12,LSMEAN,lcl,-0.76367340084358
+EFF-01,DRUG-X 5 mg @ Week 12,LSMEAN,ucl,-0.623448946013987
+EFF-01,DRUG-X 10 mg @ Week 12,LSMEAN,estimate,-1.00729951718308
+EFF-01,DRUG-X 10 mg @ Week 12,LSMEAN,se,0.0366930391845553
+EFF-01,DRUG-X 10 mg @ Week 12,LSMEAN,lcl,-1.07928321286266
+EFF-01,DRUG-X 10 mg @ Week 12,LSMEAN,ucl,-0.935315821503506
+EFF-01,Placebo @ Week 18,LSMEAN,estimate,-0.282598879530228
+EFF-01,Placebo @ Week 18,LSMEAN,se,0.0435879495162219
+EFF-01,Placebo @ Week 18,LSMEAN,lcl,-0.368108877148338
+EFF-01,Placebo @ Week 18,LSMEAN,ucl,-0.197088881912117
+EFF-01,DRUG-X 5 mg @ Week 18,LSMEAN,estimate,-0.754908342540396
+EFF-01,DRUG-X 5 mg @ Week 18,LSMEAN,se,0.0433701805882146
+EFF-01,DRUG-X 5 mg @ Week 18,LSMEAN,lcl,-0.839991125280957
+EFF-01,DRUG-X 5 mg @ Week 18,LSMEAN,ucl,-0.669825559799835
+EFF-01,DRUG-X 10 mg @ Week 18,LSMEAN,estimate,-1.06842413499839
+EFF-01,DRUG-X 10 mg @ Week 18,LSMEAN,se,0.0441619180275392
+EFF-01,DRUG-X 10 mg @ Week 18,LSMEAN,lcl,-1.15506013295789
+EFF-01,DRUG-X 10 mg @ Week 18,LSMEAN,ucl,-0.981788137038897
+EFF-01,Placebo @ Week 24,LSMEAN,estimate,-0.32312955192979
+EFF-01,Placebo @ Week 24,LSMEAN,se,0.0409329625324439
+EFF-01,Placebo @ Week 24,LSMEAN,lcl,-0.403431047354548
+EFF-01,Placebo @ Week 24,LSMEAN,ucl,-0.242828056505032
+EFF-01,DRUG-X 5 mg @ Week 24,LSMEAN,estimate,-0.800882822327868
+EFF-01,DRUG-X 5 mg @ Week 24,LSMEAN,se,0.0407165167370261
+EFF-01,DRUG-X 5 mg @ Week 24,LSMEAN,lcl,-0.880759698571039
+EFF-01,DRUG-X 5 mg @ Week 24,LSMEAN,ucl,-0.721005946084697
+EFF-01,DRUG-X 10 mg @ Week 24,LSMEAN,estimate,-1.11091193358709
+EFF-01,DRUG-X 10 mg @ Week 24,LSMEAN,se,0.0416205644296261
+EFF-01,DRUG-X 10 mg @ Week 24,LSMEAN,lcl,-1.1925623531352
+EFF-01,DRUG-X 10 mg @ Week 24,LSMEAN,ucl,-1.02926151403897
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,estimate,-0.380143275713273
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,se,0.0456412790065274
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,lcl,-0.469681455472869
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,ucl,-0.290605095953678
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,pvalue,2.03638653573293e-16
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,estimate,-0.582865391317301
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,se,0.0462028507440704
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,lcl,-0.673505251666892
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,ucl,-0.49222553096771
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,pvalue,1.63033496711411e-34
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,estimate,-0.478067716565848
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,se,0.0510677813302223
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,lcl,-0.5782515037909
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,ucl,-0.377883929340796
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,pvalue,3.31600186220526e-20
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,estimate,-0.791806060320149
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,se,0.051692382494643
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,lcl,-0.893215178047661
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,ucl,-0.690396942592638
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,pvalue,7.79210458730275e-49
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,estimate,-0.472309463010169
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,se,0.0615810902185119
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,lcl,-0.593118056585919
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,ucl,-0.351500869434418
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,pvalue,3.35024291970047e-14
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,estimate,-0.785825255468167
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,se,0.062131489053658
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,lcl,-0.907713610849754
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,ucl,-0.663936900086579
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,pvalue,1.12924030024844e-34
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,estimate,-0.477753270398078
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,se,0.0578231003133989
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,lcl,-0.591189511949894
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,ucl,-0.364317028846262
+EFF-01,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,pvalue,3.46780349520455e-16
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,estimate,-0.787782381657296
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,se,0.0584201761004669
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,lcl,-0.902389954957834
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,ucl,-0.673174808356759
+EFF-01,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,pvalue,6.73078610358839e-39
+EFF-02,Placebo,N,n,107
+EFF-02,Placebo,LSMEAN,estimate,-0.327438323747606
+EFF-02,Placebo,LSMEAN,se,0.041314869527497
+EFF-02,Placebo,LSMEAN,lcl,-0.408729316319942
+EFF-02,Placebo,LSMEAN,ucl,-0.246147331175271
+EFF-02,DRUG-X 5 mg,N,n,107
+EFF-02,DRUG-X 5 mg,LSMEAN,estimate,-0.805665011883033
+EFF-02,DRUG-X 5 mg,LSMEAN,se,0.0412308107087572
+EFF-02,DRUG-X 5 mg,LSMEAN,lcl,-0.886790610618041
+EFF-02,DRUG-X 5 mg,LSMEAN,ucl,-0.724539413148024
+EFF-02,DRUG-X 10 mg,N,n,104
+EFF-02,DRUG-X 10 mg,LSMEAN,estimate,-1.11076527898837
+EFF-02,DRUG-X 10 mg,LSMEAN,se,0.0424949386581128
+EFF-02,DRUG-X 10 mg,LSMEAN,lcl,-1.19437817144878
+EFF-02,DRUG-X 10 mg,LSMEAN,ucl,-1.02715238652796
+EFF-02,DRUG-X 5 mg vs Placebo,LSMEAN_DIFF,estimate,-0.478226688135426
+EFF-02,DRUG-X 5 mg vs Placebo,LSMEAN_DIFF,se,0.05844709254527
+EFF-02,DRUG-X 5 mg vs Placebo,LSMEAN_DIFF,lcl,-0.593226982709998
+EFF-02,DRUG-X 5 mg vs Placebo,LSMEAN_DIFF,ucl,-0.363226393560854
+EFF-02,DRUG-X 5 mg vs Placebo,LSMEAN_DIFF,pvalue,7.14975006928951e-15
+EFF-02,DRUG-X 10 mg vs Placebo,LSMEAN_DIFF,estimate,-0.78332695524076
+EFF-02,DRUG-X 10 mg vs Placebo,LSMEAN_DIFF,se,0.0590880103848973
+EFF-02,DRUG-X 10 mg vs Placebo,LSMEAN_DIFF,lcl,-0.899588317511696
+EFF-02,DRUG-X 10 mg vs Placebo,LSMEAN_DIFF,ucl,-0.667065592969824
+EFF-02,DRUG-X 10 mg vs Placebo,LSMEAN_DIFF,pvalue,4.01359108940616e-32
+EFF-03,Placebo,RESPONDERS,n,6
+EFF-03,Placebo,RESPONDERS,N,120
+EFF-03,Placebo,RESPONDERS,pct,5
+EFF-03,DRUG-X 5 mg,RESPONDERS,n,22
+EFF-03,DRUG-X 5 mg,RESPONDERS,N,120
+EFF-03,DRUG-X 5 mg,RESPONDERS,pct,18.3333333333333
+EFF-03,DRUG-X 10 mg,RESPONDERS,n,34
+EFF-03,DRUG-X 10 mg,RESPONDERS,N,117
+EFF-03,DRUG-X 10 mg,RESPONDERS,pct,29.0598290598291
+EFF-03,DRUG-X 5 mg vs Placebo,ODDS_RATIO,estimate,7.7922298422433
+EFF-03,DRUG-X 5 mg vs Placebo,ODDS_RATIO,lcl,2.65134483577957
+EFF-03,DRUG-X 5 mg vs Placebo,ODDS_RATIO,ucl,22.901150048441
+EFF-03,DRUG-X 5 mg vs Placebo,ODDS_RATIO,pvalue,0.000189451928186555
+EFF-03,DRUG-X 10 mg vs Placebo,ODDS_RATIO,estimate,32.2631269603465
+EFF-03,DRUG-X 10 mg vs Placebo,ODDS_RATIO,lcl,10.3200186209087
+EFF-03,DRUG-X 10 mg vs Placebo,ODDS_RATIO,ucl,100.863128207009
+EFF-03,DRUG-X 10 mg vs Placebo,ODDS_RATIO,pvalue,2.32295480317115e-09
+EFF-04,Placebo,EVENTS,n,58
+EFF-04,Placebo,EVENTS,N,120
+EFF-04,Placebo,KM_MEDIAN,median,153
+EFF-04,Placebo,KM_MEDIAN,lcl,111
+EFF-04,Placebo,KM_MEDIAN,ucl,
+EFF-04,DRUG-X 5 mg,EVENTS,n,42
+EFF-04,DRUG-X 5 mg,EVENTS,N,120
+EFF-04,DRUG-X 5 mg,KM_MEDIAN,median,
+EFF-04,DRUG-X 5 mg,KM_MEDIAN,lcl,
+EFF-04,DRUG-X 5 mg,KM_MEDIAN,ucl,
+EFF-04,DRUG-X 10 mg,EVENTS,n,33
+EFF-04,DRUG-X 10 mg,EVENTS,N,117
+EFF-04,DRUG-X 10 mg,KM_MEDIAN,median,
+EFF-04,DRUG-X 10 mg,KM_MEDIAN,lcl,
+EFF-04,DRUG-X 10 mg,KM_MEDIAN,ucl,
+EFF-04,DRUG-X 5 mg vs Placebo,HAZARD_RATIO,estimate,0.634986767760949
+EFF-04,DRUG-X 5 mg vs Placebo,HAZARD_RATIO,lcl,0.425673484031168
+EFF-04,DRUG-X 5 mg vs Placebo,HAZARD_RATIO,ucl,0.947224129191882
+EFF-04,DRUG-X 5 mg vs Placebo,HAZARD_RATIO,pvalue,0.0260356028428428
+EFF-04,DRUG-X 5 mg vs Placebo,LOGRANK,chisq,5.36376248105301
+EFF-04,DRUG-X 5 mg vs Placebo,LOGRANK,pvalue,0.0205593710846939
+EFF-04,DRUG-X 10 mg vs Placebo,HAZARD_RATIO,estimate,0.489510114370116
+EFF-04,DRUG-X 10 mg vs Placebo,HAZARD_RATIO,lcl,0.31830885888076
+EFF-04,DRUG-X 10 mg vs Placebo,HAZARD_RATIO,ucl,0.752791338931621
+EFF-04,DRUG-X 10 mg vs Placebo,HAZARD_RATIO,pvalue,0.00114132994865031
+EFF-04,DRUG-X 10 mg vs Placebo,LOGRANK,chisq,11.7589915312197
+EFF-04,DRUG-X 10 mg vs Placebo,LOGRANK,pvalue,0.000605500234047653
+EFF-05,Placebo,N_SUBJECTS,n,115
+EFF-05,DRUG-X 5 mg,N_SUBJECTS,n,117
+EFF-05,DRUG-X 10 mg,N_SUBJECTS,n,113
+EFF-05,Placebo @ Week 6,LSMEAN,estimate,-1.40595186481182
+EFF-05,Placebo @ Week 6,LSMEAN,se,1.48011484718589
+EFF-05,Placebo @ Week 6,LSMEAN,lcl,-4.30961258898266
+EFF-05,Placebo @ Week 6,LSMEAN,ucl,1.49770885935902
+EFF-05,DRUG-X 5 mg @ Week 6,LSMEAN,estimate,-11.557978434917
+EFF-05,DRUG-X 5 mg @ Week 6,LSMEAN,se,1.46791542070211
+EFF-05,DRUG-X 5 mg @ Week 6,LSMEAN,lcl,-14.4377065597995
+EFF-05,DRUG-X 5 mg @ Week 6,LSMEAN,ucl,-8.67825031003441
+EFF-05,DRUG-X 10 mg @ Week 6,LSMEAN,estimate,-17.9676080123658
+EFF-05,DRUG-X 10 mg @ Week 6,LSMEAN,se,1.50261428150213
+EFF-05,DRUG-X 10 mg @ Week 6,LSMEAN,lcl,-20.9154076922834
+EFF-05,DRUG-X 10 mg @ Week 6,LSMEAN,ucl,-15.0198083324481
+EFF-05,Placebo @ Week 12,LSMEAN,estimate,-4.84092140180063
+EFF-05,Placebo @ Week 12,LSMEAN,se,1.47690632181793
+EFF-05,Placebo @ Week 12,LSMEAN,lcl,-7.73828770286561
+EFF-05,Placebo @ Week 12,LSMEAN,ucl,-1.94355510073564
+EFF-05,DRUG-X 5 mg @ Week 12,LSMEAN,estimate,-18.7760465085061
+EFF-05,DRUG-X 5 mg @ Week 12,LSMEAN,se,1.45304039474951
+EFF-05,DRUG-X 5 mg @ Week 12,LSMEAN,lcl,-21.6265930947319
+EFF-05,DRUG-X 5 mg @ Week 12,LSMEAN,ucl,-15.9254999222803
+EFF-05,DRUG-X 10 mg @ Week 12,LSMEAN,estimate,-26.355897866767
+EFF-05,DRUG-X 10 mg @ Week 12,LSMEAN,se,1.4879501056754
+EFF-05,DRUG-X 10 mg @ Week 12,LSMEAN,lcl,-29.2749296497331
+EFF-05,DRUG-X 10 mg @ Week 12,LSMEAN,ucl,-23.436866083801
+EFF-05,Placebo @ Week 18,LSMEAN,estimate,-4.9602829579454
+EFF-05,Placebo @ Week 18,LSMEAN,se,1.56787986149209
+EFF-05,Placebo @ Week 18,LSMEAN,lcl,-8.03611939231991
+EFF-05,Placebo @ Week 18,LSMEAN,ucl,-1.88444652357089
+EFF-05,DRUG-X 5 mg @ Week 18,LSMEAN,estimate,-21.9372306537076
+EFF-05,DRUG-X 5 mg @ Week 18,LSMEAN,se,1.56588676503331
+EFF-05,DRUG-X 5 mg @ Week 18,LSMEAN,lcl,-25.0091570699387
+EFF-05,DRUG-X 5 mg @ Week 18,LSMEAN,ucl,-18.8653042374765
+EFF-05,DRUG-X 10 mg @ Week 18,LSMEAN,estimate,-26.8747775391378
+EFF-05,DRUG-X 10 mg @ Week 18,LSMEAN,se,1.59144218179497
+EFF-05,DRUG-X 10 mg @ Week 18,LSMEAN,lcl,-29.9968380784619
+EFF-05,DRUG-X 10 mg @ Week 18,LSMEAN,ucl,-23.7527169998137
+EFF-05,Placebo @ Week 24,LSMEAN,estimate,-3.02291220518132
+EFF-05,Placebo @ Week 24,LSMEAN,se,1.68590702363527
+EFF-05,Placebo @ Week 24,LSMEAN,lcl,-6.33029204698266
+EFF-05,Placebo @ Week 24,LSMEAN,ucl,0.284467636620033
+EFF-05,DRUG-X 5 mg @ Week 24,LSMEAN,estimate,-22.6807432339412
+EFF-05,DRUG-X 5 mg @ Week 24,LSMEAN,se,1.68351906924688
+EFF-05,DRUG-X 5 mg @ Week 24,LSMEAN,lcl,-25.983438432938
+EFF-05,DRUG-X 5 mg @ Week 24,LSMEAN,ucl,-19.3780480349443
+EFF-05,DRUG-X 10 mg @ Week 24,LSMEAN,estimate,-28.7323162108907
+EFF-05,DRUG-X 10 mg @ Week 24,LSMEAN,se,1.71797179890748
+EFF-05,DRUG-X 10 mg @ Week 24,LSMEAN,lcl,-32.1026001096065
+EFF-05,DRUG-X 10 mg @ Week 24,LSMEAN,ucl,-25.3620323121749
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,estimate,-10.1520265701051
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,se,2.08469015942273
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,lcl,-14.2417314666475
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,ucl,-6.06232167356274
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 6,LSMEAN_DIFF,pvalue,1.25342607260852e-06
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,estimate,-16.5616561475539
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,se,2.10433222700555
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,lcl,-20.6898944729652
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,ucl,-12.4334178221427
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 6,LSMEAN_DIFF,pvalue,7.37627406724841e-15
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,estimate,-13.9351251067055
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,se,2.07226929494553
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,lcl,-18.0004629911804
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,ucl,-9.8697872222306
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 12,LSMEAN_DIFF,pvalue,2.62508555036316e-11
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,estimate,-21.5149764649664
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,se,2.09285257671075
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,lcl,-25.620694234117
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,ucl,-17.4092586958158
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 12,LSMEAN_DIFF,pvalue,6.83334615221655e-24
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,estimate,-16.9769476957622
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,se,2.21592151932675
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,lcl,-21.3240997399076
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,ucl,-12.6297956516168
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 18,LSMEAN_DIFF,pvalue,3.56591751174028e-14
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,estimate,-21.9144945811924
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,se,2.23018938533982
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,lcl,-26.2896370493503
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,ucl,-17.5393521130346
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 18,LSMEAN_DIFF,pvalue,4.92055998156016e-22
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,estimate,-19.6578310287598
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,se,2.38263048967157
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,lcl,-24.3320295115499
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,ucl,-14.9836325459698
+EFF-05,DRUG-X 5 mg vs Placebo @ Week 24,LSMEAN_DIFF,pvalue,3.81082377438442e-16
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,estimate,-25.7094040057094
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,se,2.40303225838841
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,lcl,-30.4236262843821
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,ucl,-20.9951817270367
+EFF-05,DRUG-X 10 mg vs Placebo @ Week 24,LSMEAN_DIFF,pvalue,1.14939610929237e-25
+SAF-01,Placebo,Any TEAE,n,34
+SAF-01,Placebo,Any TEAE,pct,28.3333333333333
+SAF-01,DRUG-X 5 mg,Any TEAE,n,42
+SAF-01,DRUG-X 5 mg,Any TEAE,pct,35
+SAF-01,DRUG-X 10 mg,Any TEAE,n,55
+SAF-01,DRUG-X 10 mg,Any TEAE,pct,47.008547008547
+SAF-01,Placebo,Any serious TEAE,n,1
+SAF-01,Placebo,Any serious TEAE,pct,0.833333333333333
+SAF-01,DRUG-X 5 mg,Any serious TEAE,n,2
+SAF-01,DRUG-X 5 mg,Any serious TEAE,pct,1.66666666666667
+SAF-01,DRUG-X 10 mg,Any serious TEAE,n,1
+SAF-01,DRUG-X 10 mg,Any serious TEAE,pct,0.854700854700855
+SAF-01,Placebo,Any drug-related TEAE,n,8
+SAF-01,Placebo,Any drug-related TEAE,pct,6.66666666666667
+SAF-01,DRUG-X 5 mg,Any drug-related TEAE,n,19
+SAF-01,DRUG-X 5 mg,Any drug-related TEAE,pct,15.8333333333333
+SAF-01,DRUG-X 10 mg,Any drug-related TEAE,n,27
+SAF-01,DRUG-X 10 mg,Any drug-related TEAE,pct,23.0769230769231
+SAF-01,Placebo,Any severe TEAE,n,4
+SAF-01,Placebo,Any severe TEAE,pct,3.33333333333333
+SAF-01,DRUG-X 5 mg,Any severe TEAE,n,3
+SAF-01,DRUG-X 5 mg,Any severe TEAE,pct,2.5
+SAF-01,DRUG-X 10 mg,Any severe TEAE,n,3
+SAF-01,DRUG-X 10 mg,Any severe TEAE,pct,2.56410256410256
+SAF-01,Placebo,TEAE leading to study drug discontinuation,n,0
+SAF-01,Placebo,TEAE leading to study drug discontinuation,pct,0
+SAF-01,DRUG-X 5 mg,TEAE leading to study drug discontinuation,n,3
+SAF-01,DRUG-X 5 mg,TEAE leading to study drug discontinuation,pct,2.5
+SAF-01,DRUG-X 10 mg,TEAE leading to study drug discontinuation,n,0
+SAF-01,DRUG-X 10 mg,TEAE leading to study drug discontinuation,pct,0
+SAF-02,Placebo,Infections and infestations,n,15
+SAF-02,Placebo,Infections and infestations,pct,12.5
+SAF-02,DRUG-X 5 mg,Infections and infestations,n,16
+SAF-02,DRUG-X 5 mg,Infections and infestations,pct,13.3333333333333
+SAF-02,DRUG-X 10 mg,Infections and infestations,n,27
+SAF-02,DRUG-X 10 mg,Infections and infestations,pct,23.0769230769231
+SAF-02,Placebo,Infections and infestations | Nasopharyngitis,n,13
+SAF-02,Placebo,Infections and infestations | Nasopharyngitis,pct,10.8333333333333
+SAF-02,DRUG-X 5 mg,Infections and infestations | Nasopharyngitis,n,8
+SAF-02,DRUG-X 5 mg,Infections and infestations | Nasopharyngitis,pct,6.66666666666667
+SAF-02,DRUG-X 10 mg,Infections and infestations | Nasopharyngitis,n,12
+SAF-02,DRUG-X 10 mg,Infections and infestations | Nasopharyngitis,pct,10.2564102564103
+SAF-02,Placebo,Infections and infestations | Urinary tract infection,n,1
+SAF-02,Placebo,Infections and infestations | Urinary tract infection,pct,0.833333333333333
+SAF-02,DRUG-X 5 mg,Infections and infestations | Urinary tract infection,n,6
+SAF-02,DRUG-X 5 mg,Infections and infestations | Urinary tract infection,pct,5
+SAF-02,DRUG-X 10 mg,Infections and infestations | Urinary tract infection,n,10
+SAF-02,DRUG-X 10 mg,Infections and infestations | Urinary tract infection,pct,8.54700854700855
+SAF-02,Placebo,Infections and infestations | Genital infection fungal,n,1
+SAF-02,Placebo,Infections and infestations | Genital infection fungal,pct,0.833333333333333
+SAF-02,DRUG-X 5 mg,Infections and infestations | Genital infection fungal,n,2
+SAF-02,DRUG-X 5 mg,Infections and infestations | Genital infection fungal,pct,1.66666666666667
+SAF-02,DRUG-X 10 mg,Infections and infestations | Genital infection fungal,n,6
+SAF-02,DRUG-X 10 mg,Infections and infestations | Genital infection fungal,pct,5.12820512820513
+SAF-02,Placebo,Gastrointestinal disorders,n,12
+SAF-02,Placebo,Gastrointestinal disorders,pct,10
+SAF-02,DRUG-X 5 mg,Gastrointestinal disorders,n,13
+SAF-02,DRUG-X 5 mg,Gastrointestinal disorders,pct,10.8333333333333
+SAF-02,DRUG-X 10 mg,Gastrointestinal disorders,n,12
+SAF-02,DRUG-X 10 mg,Gastrointestinal disorders,pct,10.2564102564103
+SAF-02,Placebo,Gastrointestinal disorders | Diarrhoea,n,6
+SAF-02,Placebo,Gastrointestinal disorders | Diarrhoea,pct,5
+SAF-02,DRUG-X 5 mg,Gastrointestinal disorders | Diarrhoea,n,7
+SAF-02,DRUG-X 5 mg,Gastrointestinal disorders | Diarrhoea,pct,5.83333333333333
+SAF-02,DRUG-X 10 mg,Gastrointestinal disorders | Diarrhoea,n,8
+SAF-02,DRUG-X 10 mg,Gastrointestinal disorders | Diarrhoea,pct,6.83760683760684
+SAF-02,Placebo,Gastrointestinal disorders | Nausea,n,6
+SAF-02,Placebo,Gastrointestinal disorders | Nausea,pct,5
+SAF-02,DRUG-X 5 mg,Gastrointestinal disorders | Nausea,n,6
+SAF-02,DRUG-X 5 mg,Gastrointestinal disorders | Nausea,pct,5
+SAF-02,DRUG-X 10 mg,Gastrointestinal disorders | Nausea,n,4
+SAF-02,DRUG-X 10 mg,Gastrointestinal disorders | Nausea,pct,3.41880341880342
+SAF-02,Placebo,Nervous system disorders,n,6
+SAF-02,Placebo,Nervous system disorders,pct,5
+SAF-02,DRUG-X 5 mg,Nervous system disorders,n,13
+SAF-02,DRUG-X 5 mg,Nervous system disorders,pct,10.8333333333333
+SAF-02,DRUG-X 10 mg,Nervous system disorders,n,13
+SAF-02,DRUG-X 10 mg,Nervous system disorders,pct,11.1111111111111
+SAF-02,Placebo,Nervous system disorders | Headache,n,5
+SAF-02,Placebo,Nervous system disorders | Headache,pct,4.16666666666667
+SAF-02,DRUG-X 5 mg,Nervous system disorders | Headache,n,10
+SAF-02,DRUG-X 5 mg,Nervous system disorders | Headache,pct,8.33333333333333
+SAF-02,DRUG-X 10 mg,Nervous system disorders | Headache,n,10
+SAF-02,DRUG-X 10 mg,Nervous system disorders | Headache,pct,8.54700854700855
+SAF-02,Placebo,Nervous system disorders | Dizziness,n,1
+SAF-02,Placebo,Nervous system disorders | Dizziness,pct,0.833333333333333
+SAF-02,DRUG-X 5 mg,Nervous system disorders | Dizziness,n,3
+SAF-02,DRUG-X 5 mg,Nervous system disorders | Dizziness,pct,2.5
+SAF-02,DRUG-X 10 mg,Nervous system disorders | Dizziness,n,3
+SAF-02,DRUG-X 10 mg,Nervous system disorders | Dizziness,pct,2.56410256410256
+SAF-02,Placebo,Metabolism and nutrition disorders,n,3
+SAF-02,Placebo,Metabolism and nutrition disorders,pct,2.5
+SAF-02,DRUG-X 5 mg,Metabolism and nutrition disorders,n,2
+SAF-02,DRUG-X 5 mg,Metabolism and nutrition disorders,pct,1.66666666666667
+SAF-02,DRUG-X 10 mg,Metabolism and nutrition disorders,n,7
+SAF-02,DRUG-X 10 mg,Metabolism and nutrition disorders,pct,5.98290598290598
+SAF-02,Placebo,Metabolism and nutrition disorders | Hypoglycaemia,n,3
+SAF-02,Placebo,Metabolism and nutrition disorders | Hypoglycaemia,pct,2.5
+SAF-02,DRUG-X 5 mg,Metabolism and nutrition disorders | Hypoglycaemia,n,2
+SAF-02,DRUG-X 5 mg,Metabolism and nutrition disorders | Hypoglycaemia,pct,1.66666666666667
+SAF-02,DRUG-X 10 mg,Metabolism and nutrition disorders | Hypoglycaemia,n,7
+SAF-02,DRUG-X 10 mg,Metabolism and nutrition disorders | Hypoglycaemia,pct,5.98290598290598
+SAF-02,Placebo,Renal and urinary disorders,n,1
+SAF-02,Placebo,Renal and urinary disorders,pct,0.833333333333333
+SAF-02,DRUG-X 5 mg,Renal and urinary disorders,n,4
+SAF-02,DRUG-X 5 mg,Renal and urinary disorders,pct,3.33333333333333
+SAF-02,DRUG-X 10 mg,Renal and urinary disorders,n,3
+SAF-02,DRUG-X 10 mg,Renal and urinary disorders,pct,2.56410256410256
+SAF-02,Placebo,Renal and urinary disorders | Pollakiuria,n,1
+SAF-02,Placebo,Renal and urinary disorders | Pollakiuria,pct,0.833333333333333
+SAF-02,DRUG-X 5 mg,Renal and urinary disorders | Pollakiuria,n,4
+SAF-02,DRUG-X 5 mg,Renal and urinary disorders | Pollakiuria,pct,3.33333333333333
+SAF-02,DRUG-X 10 mg,Renal and urinary disorders | Pollakiuria,n,3
+SAF-02,DRUG-X 10 mg,Renal and urinary disorders | Pollakiuria,pct,2.56410256410256
+SAF-02,Placebo,Vascular disorders,n,0
+SAF-02,Placebo,Vascular disorders,pct,0
+SAF-02,DRUG-X 5 mg,Vascular disorders,n,3
+SAF-02,DRUG-X 5 mg,Vascular disorders,pct,2.5
+SAF-02,DRUG-X 10 mg,Vascular disorders,n,2
+SAF-02,DRUG-X 10 mg,Vascular disorders,pct,1.70940170940171
+SAF-02,Placebo,Vascular disorders | Hypotension,n,0
+SAF-02,Placebo,Vascular disorders | Hypotension,pct,0
+SAF-02,DRUG-X 5 mg,Vascular disorders | Hypotension,n,3
+SAF-02,DRUG-X 5 mg,Vascular disorders | Hypotension,pct,2.5
+SAF-02,DRUG-X 10 mg,Vascular disorders | Hypotension,n,2
+SAF-02,DRUG-X 10 mg,Vascular disorders | Hypotension,pct,1.70940170940171
+DEM-01,Placebo,AGE,n,120
+DEM-01,Placebo,AGE,mean,56.8666666666667
+DEM-01,Placebo,AGE,sd,9.94686161673163
+DEM-01,Placebo,AGE,median,57
+DEM-01,Placebo,AGE,min,33
+DEM-01,Placebo,AGE,max,76
+DEM-01,DRUG-X 5 mg,AGE,n,120
+DEM-01,DRUG-X 5 mg,AGE,mean,56.1166666666667
+DEM-01,DRUG-X 5 mg,AGE,sd,8.84999485669825
+DEM-01,DRUG-X 5 mg,AGE,median,56.5
+DEM-01,DRUG-X 5 mg,AGE,min,32
+DEM-01,DRUG-X 5 mg,AGE,max,80
+DEM-01,DRUG-X 10 mg,AGE,n,117
+DEM-01,DRUG-X 10 mg,AGE,mean,56.4700854700855
+DEM-01,DRUG-X 10 mg,AGE,sd,10.0597976341926
+DEM-01,DRUG-X 10 mg,AGE,median,56
+DEM-01,DRUG-X 10 mg,AGE,min,28
+DEM-01,DRUG-X 10 mg,AGE,max,76
+DEM-01,Total,AGE,n,357
+DEM-01,Total,AGE,mean,56.484593837535
+DEM-01,Total,AGE,sd,9.60851174420374
+DEM-01,Total,AGE,median,57
+DEM-01,Total,AGE,min,28
+DEM-01,Total,AGE,max,80
+DEM-01,Placebo,BMIBL,n,120
+DEM-01,Placebo,BMIBL,mean,31.5325
+DEM-01,Placebo,BMIBL,sd,5.19092877976944
+DEM-01,Placebo,BMIBL,median,31.6
+DEM-01,Placebo,BMIBL,min,20
+DEM-01,Placebo,BMIBL,max,42.5
+DEM-01,DRUG-X 5 mg,BMIBL,n,120
+DEM-01,DRUG-X 5 mg,BMIBL,mean,31.6433333333333
+DEM-01,DRUG-X 5 mg,BMIBL,sd,4.93220821449667
+DEM-01,DRUG-X 5 mg,BMIBL,median,31.85
+DEM-01,DRUG-X 5 mg,BMIBL,min,21.4
+DEM-01,DRUG-X 5 mg,BMIBL,max,42.8
+DEM-01,DRUG-X 10 mg,BMIBL,n,117
+DEM-01,DRUG-X 10 mg,BMIBL,mean,31.6282051282051
+DEM-01,DRUG-X 10 mg,BMIBL,sd,4.8322345468924
+DEM-01,DRUG-X 10 mg,BMIBL,median,31.6
+DEM-01,DRUG-X 10 mg,BMIBL,min,20.7
+DEM-01,DRUG-X 10 mg,BMIBL,max,45.8
+DEM-01,Total,BMIBL,n,357
+DEM-01,Total,BMIBL,mean,31.6011204481793
+DEM-01,Total,BMIBL,sd,4.97492012013697
+DEM-01,Total,BMIBL,median,31.6
+DEM-01,Total,BMIBL,min,20
+DEM-01,Total,BMIBL,max,45.8
+DEM-01,Placebo,WEIGHTBL,n,120
+DEM-01,Placebo,WEIGHTBL,mean,92.525
+DEM-01,Placebo,WEIGHTBL,sd,18.6071155179721
+DEM-01,Placebo,WEIGHTBL,median,90.25
+DEM-01,Placebo,WEIGHTBL,min,49.8
+DEM-01,Placebo,WEIGHTBL,max,139.6
+DEM-01,DRUG-X 5 mg,WEIGHTBL,n,120
+DEM-01,DRUG-X 5 mg,WEIGHTBL,mean,89.7491666666667
+DEM-01,DRUG-X 5 mg,WEIGHTBL,sd,16.4788940429736
+DEM-01,DRUG-X 5 mg,WEIGHTBL,median,89.6
+DEM-01,DRUG-X 5 mg,WEIGHTBL,min,50.9
+DEM-01,DRUG-X 5 mg,WEIGHTBL,max,144.8
+DEM-01,DRUG-X 10 mg,WEIGHTBL,n,117
+DEM-01,DRUG-X 10 mg,WEIGHTBL,mean,91.4213675213675
+DEM-01,DRUG-X 10 mg,WEIGHTBL,sd,17.478656092601
+DEM-01,DRUG-X 10 mg,WEIGHTBL,median,91.8
+DEM-01,DRUG-X 10 mg,WEIGHTBL,min,55.2
+DEM-01,DRUG-X 10 mg,WEIGHTBL,max,135.9
+DEM-01,Total,WEIGHTBL,n,357
+DEM-01,Total,WEIGHTBL,mean,91.2302521008403
+DEM-01,Total,WEIGHTBL,sd,17.5318917492395
+DEM-01,Total,WEIGHTBL,median,90
+DEM-01,Total,WEIGHTBL,min,49.8
+DEM-01,Total,WEIGHTBL,max,144.8
+DEM-01,Placebo,HBA1CBL,n,120
+DEM-01,Placebo,HBA1CBL,mean,8.22666666666667
+DEM-01,Placebo,HBA1CBL,sd,0.742325817311791
+DEM-01,Placebo,HBA1CBL,median,8.1
+DEM-01,Placebo,HBA1CBL,min,7
+DEM-01,Placebo,HBA1CBL,max,10.1
+DEM-01,DRUG-X 5 mg,HBA1CBL,n,120
+DEM-01,DRUG-X 5 mg,HBA1CBL,mean,8.37583333333333
+DEM-01,DRUG-X 5 mg,HBA1CBL,sd,0.773945021534827
+DEM-01,DRUG-X 5 mg,HBA1CBL,median,8.4
+DEM-01,DRUG-X 5 mg,HBA1CBL,min,7
+DEM-01,DRUG-X 5 mg,HBA1CBL,max,10.1
+DEM-01,DRUG-X 10 mg,HBA1CBL,n,117
+DEM-01,DRUG-X 10 mg,HBA1CBL,mean,8.45726495726496
+DEM-01,DRUG-X 10 mg,HBA1CBL,sd,0.757299676404335
+DEM-01,DRUG-X 10 mg,HBA1CBL,median,8.4
+DEM-01,DRUG-X 10 mg,HBA1CBL,min,7.1
+DEM-01,DRUG-X 10 mg,HBA1CBL,max,10.2
+DEM-01,Total,HBA1CBL,n,357
+DEM-01,Total,HBA1CBL,mean,8.35238095238095
+DEM-01,Total,HBA1CBL,sd,0.761854766952537
+DEM-01,Total,HBA1CBL,median,8.3
+DEM-01,Total,HBA1CBL,min,7
+DEM-01,Total,HBA1CBL,max,10.2
+DEM-01,Placebo,FPGBL,n,120
+DEM-01,Placebo,FPGBL,mean,190.833333333333
+DEM-01,Placebo,FPGBL,sd,31.2190238633496
+DEM-01,Placebo,FPGBL,median,189.5
+DEM-01,Placebo,FPGBL,min,109
+DEM-01,Placebo,FPGBL,max,272
+DEM-01,DRUG-X 5 mg,FPGBL,n,120
+DEM-01,DRUG-X 5 mg,FPGBL,mean,192.525
+DEM-01,DRUG-X 5 mg,FPGBL,sd,33.4593601479856
+DEM-01,DRUG-X 5 mg,FPGBL,median,190.5
+DEM-01,DRUG-X 5 mg,FPGBL,min,130
+DEM-01,DRUG-X 5 mg,FPGBL,max,291
+DEM-01,DRUG-X 10 mg,FPGBL,n,117
+DEM-01,DRUG-X 10 mg,FPGBL,mean,195.188034188034
+DEM-01,DRUG-X 10 mg,FPGBL,sd,32.6007540699576
+DEM-01,DRUG-X 10 mg,FPGBL,median,192
+DEM-01,DRUG-X 10 mg,FPGBL,min,110
+DEM-01,DRUG-X 10 mg,FPGBL,max,264
+DEM-01,Total,FPGBL,n,357
+DEM-01,Total,FPGBL,mean,192.829131652661
+DEM-01,Total,FPGBL,sd,32.3963592519774
+DEM-01,Total,FPGBL,median,191
+DEM-01,Total,FPGBL,min,109
+DEM-01,Total,FPGBL,max,291
+DEM-01,Placebo,AGEGR1=<65,n,89
+DEM-01,Placebo,AGEGR1=<65,pct,74.1666666666667
+DEM-01,Placebo,AGEGR1=>=65,n,31
+DEM-01,Placebo,AGEGR1=>=65,pct,25.8333333333333
+DEM-01,DRUG-X 5 mg,AGEGR1=<65,n,105
+DEM-01,DRUG-X 5 mg,AGEGR1=<65,pct,87.5
+DEM-01,DRUG-X 5 mg,AGEGR1=>=65,n,15
+DEM-01,DRUG-X 5 mg,AGEGR1=>=65,pct,12.5
+DEM-01,DRUG-X 10 mg,AGEGR1=<65,n,88
+DEM-01,DRUG-X 10 mg,AGEGR1=<65,pct,75.2136752136752
+DEM-01,DRUG-X 10 mg,AGEGR1=>=65,n,29
+DEM-01,DRUG-X 10 mg,AGEGR1=>=65,pct,24.7863247863248
+DEM-01,Total,AGEGR1=<65,n,282
+DEM-01,Total,AGEGR1=<65,pct,78.9915966386555
+DEM-01,Total,AGEGR1=>=65,n,75
+DEM-01,Total,AGEGR1=>=65,pct,21.0084033613445
+DEM-01,Placebo,SEX=F,n,52
+DEM-01,Placebo,SEX=F,pct,43.3333333333333
+DEM-01,Placebo,SEX=M,n,68
+DEM-01,Placebo,SEX=M,pct,56.6666666666667
+DEM-01,DRUG-X 5 mg,SEX=F,n,58
+DEM-01,DRUG-X 5 mg,SEX=F,pct,48.3333333333333
+DEM-01,DRUG-X 5 mg,SEX=M,n,62
+DEM-01,DRUG-X 5 mg,SEX=M,pct,51.6666666666667
+DEM-01,DRUG-X 10 mg,SEX=F,n,54
+DEM-01,DRUG-X 10 mg,SEX=F,pct,46.1538461538462
+DEM-01,DRUG-X 10 mg,SEX=M,n,63
+DEM-01,DRUG-X 10 mg,SEX=M,pct,53.8461538461538
+DEM-01,Total,SEX=F,n,164
+DEM-01,Total,SEX=F,pct,45.9383753501401
+DEM-01,Total,SEX=M,n,193
+DEM-01,Total,SEX=M,pct,54.0616246498599
+DEM-01,Placebo,RACE=ASIAN,n,45
+DEM-01,Placebo,RACE=ASIAN,pct,37.5
+DEM-01,Placebo,RACE=BLACK OR AFRICAN AMERICAN,n,15
+DEM-01,Placebo,RACE=BLACK OR AFRICAN AMERICAN,pct,12.5
+DEM-01,Placebo,RACE=OTHER,n,4
+DEM-01,Placebo,RACE=OTHER,pct,3.33333333333333
+DEM-01,Placebo,RACE=WHITE,n,56
+DEM-01,Placebo,RACE=WHITE,pct,46.6666666666667
+DEM-01,DRUG-X 5 mg,RACE=ASIAN,n,62
+DEM-01,DRUG-X 5 mg,RACE=ASIAN,pct,51.6666666666667
+DEM-01,DRUG-X 5 mg,RACE=BLACK OR AFRICAN AMERICAN,n,5
+DEM-01,DRUG-X 5 mg,RACE=BLACK OR AFRICAN AMERICAN,pct,4.16666666666667
+DEM-01,DRUG-X 5 mg,RACE=OTHER,n,3
+DEM-01,DRUG-X 5 mg,RACE=OTHER,pct,2.5
+DEM-01,DRUG-X 5 mg,RACE=WHITE,n,50
+DEM-01,DRUG-X 5 mg,RACE=WHITE,pct,41.6666666666667
+DEM-01,DRUG-X 10 mg,RACE=ASIAN,n,38
+DEM-01,DRUG-X 10 mg,RACE=ASIAN,pct,32.4786324786325
+DEM-01,DRUG-X 10 mg,RACE=BLACK OR AFRICAN AMERICAN,n,10
+DEM-01,DRUG-X 10 mg,RACE=BLACK OR AFRICAN AMERICAN,pct,8.54700854700855
+DEM-01,DRUG-X 10 mg,RACE=OTHER,n,5
+DEM-01,DRUG-X 10 mg,RACE=OTHER,pct,4.27350427350427
+DEM-01,DRUG-X 10 mg,RACE=WHITE,n,64
+DEM-01,DRUG-X 10 mg,RACE=WHITE,pct,54.7008547008547
+DEM-01,Total,RACE=ASIAN,n,145
+DEM-01,Total,RACE=ASIAN,pct,40.6162464985994
+DEM-01,Total,RACE=BLACK OR AFRICAN AMERICAN,n,30
+DEM-01,Total,RACE=BLACK OR AFRICAN AMERICAN,pct,8.40336134453782
+DEM-01,Total,RACE=OTHER,n,12
+DEM-01,Total,RACE=OTHER,pct,3.36134453781513
+DEM-01,Total,RACE=WHITE,n,170
+DEM-01,Total,RACE=WHITE,pct,47.6190476190476
+DEM-01,Placebo,REGION=Asia,n,33
+DEM-01,Placebo,REGION=Asia,pct,27.5
+DEM-01,Placebo,REGION=Europe,n,46
+DEM-01,Placebo,REGION=Europe,pct,38.3333333333333
+DEM-01,Placebo,REGION=North America,n,41
+DEM-01,Placebo,REGION=North America,pct,34.1666666666667
+DEM-01,DRUG-X 5 mg,REGION=Asia,n,37
+DEM-01,DRUG-X 5 mg,REGION=Asia,pct,30.8333333333333
+DEM-01,DRUG-X 5 mg,REGION=Europe,n,33
+DEM-01,DRUG-X 5 mg,REGION=Europe,pct,27.5
+DEM-01,DRUG-X 5 mg,REGION=North America,n,50
+DEM-01,DRUG-X 5 mg,REGION=North America,pct,41.6666666666667
+DEM-01,DRUG-X 10 mg,REGION=Asia,n,24
+DEM-01,DRUG-X 10 mg,REGION=Asia,pct,20.5128205128205
+DEM-01,DRUG-X 10 mg,REGION=Europe,n,41
+DEM-01,DRUG-X 10 mg,REGION=Europe,pct,35.042735042735
+DEM-01,DRUG-X 10 mg,REGION=North America,n,52
+DEM-01,DRUG-X 10 mg,REGION=North America,pct,44.4444444444444
+DEM-01,Total,REGION=Asia,n,94
+DEM-01,Total,REGION=Asia,pct,26.3305322128852
+DEM-01,Total,REGION=Europe,n,120
+DEM-01,Total,REGION=Europe,pct,33.6134453781513
+DEM-01,Total,REGION=North America,n,143
+DEM-01,Total,REGION=North America,pct,40.0560224089636
+EFF-01,DRUG-X 5 mg vs Placebo,MULTIPLICITY,adj_pvalue,3.46780349520455e-16
+EFF-01,DRUG-X 5 mg vs Placebo,MULTIPLICITY,rejected,1
+EFF-01,DRUG-X 10 mg vs Placebo,MULTIPLICITY,adj_pvalue,1.34615722071768e-38
+EFF-01,DRUG-X 10 mg vs Placebo,MULTIPLICITY,rejected,1
+EFF-03,DRUG-X 5 mg vs Placebo,MULTIPLICITY,adj_pvalue,0.000189451928186555
+EFF-03,DRUG-X 5 mg vs Placebo,MULTIPLICITY,rejected,1
+EFF-03,DRUG-X 10 mg vs Placebo,MULTIPLICITY,adj_pvalue,4.6459096063423e-09
+EFF-03,DRUG-X 10 mg vs Placebo,MULTIPLICITY,rejected,1
+EFF-05,DRUG-X 5 mg vs Placebo,MULTIPLICITY,adj_pvalue,1.14324713231533e-15
+EFF-05,DRUG-X 5 mg vs Placebo,MULTIPLICITY,rejected,1
+EFF-05,DRUG-X 10 mg vs Placebo,MULTIPLICITY,adj_pvalue,4.59758443716946e-25
+EFF-05,DRUG-X 10 mg vs Placebo,MULTIPLICITY,rejected,1

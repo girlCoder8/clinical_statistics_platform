@@ -1,0 +1,27 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+        args: ["--maxkb=500"]
+      - id: detect-private-key
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.5.0
+    hooks:
+      - id: ruff
+        args: [--fix]
+  - repo: local
+    hooks:
+      - id: validate-sap
+        name: Validate SAP YAML against schema
+        entry: python -c "import sys; from csp.sap.schema import load_sap; [load_sap(f) for f in sys.argv[1:]]"
+        language: system
+        files: ^config/sap/.*\.yaml$
+      - id: no-patient-data
+        name: Block data files from being committed
+        entry: bash -c 'echo "Data files (.sas7bdat/.xpt/.sqlite/.parquet) must not be committed"; exit 1'
+        language: system
+        files: \.(sas7bdat|xpt|sqlite|parquet)$

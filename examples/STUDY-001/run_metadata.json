@@ -1,0 +1,72 @@
+{
+  "package": "csp",
+  "package_version": "1.0.0",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+  "run_utc": "2026-12-10T16:52:40+00:00",
+  "git_commit": null,
+  "sap_file": "/home/claude/clinical-stats-platform/config/sap/STUDY-001.yaml",
+  "sap_sha256": "9d32f0ab9ce26ab1810dca3fb3be46b79f0816ed49a488b5d50d80135f68fa5b",
+  "sap_version": "1.0",
+  "db_file": "/home/claude/clinical-stats-platform/data/reporting/STUDY-001.sqlite",
+  "db_sha256": "da5e2f6cdfd21d7c575260278e2ade17509e0f06b9dffdebd4fff7c655f97014",
+  "implementation": "python",
+  "analyses": [
+    {
+      "analysis_id": "EFF-01",
+      "type": "mmrm",
+      "status": "OK",
+      "n_rows": 91,
+      "message": ""
+    },
+    {
+      "analysis_id": "EFF-02",
+      "type": "ancova",
+      "status": "OK",
+      "n_rows": 25,
+      "message": ""
+    },
+    {
+      "analysis_id": "EFF-03",
+      "type": "logistic",
+      "status": "OK",
+      "n_rows": 17,
+      "message": ""
+    },
+    {
+      "analysis_id": "EFF-04",
+      "type": "cox_km",
+      "status": "OK",
+      "n_rows": 27,
+      "message": ""
+    },
+    {
+      "analysis_id": "EFF-05",
+      "type": "mmrm",
+      "status": "OK",
+      "n_rows": 91,
+      "message": ""
+    },
+    {
+      "analysis_id": "SAF-01",
+      "type": "ae_overview",
+      "status": "OK",
+      "n_rows": 30,
+      "message": ""
+    },
+    {
+      "analysis_id": "SAF-02",
+      "type": "ae_soc_pt",
+      "status": "OK",
+      "n_rows": 96,
+      "message": ""
+    },
+    {
+      "analysis_id": "DEM-01",
+      "type": "demographics",
+      "status": "OK",
+      "n_rows": 208,
+      "message": ""
+    }
+  ]
+}

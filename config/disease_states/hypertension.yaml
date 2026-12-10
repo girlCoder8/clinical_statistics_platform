@@ -1,0 +1,37 @@
+# =============================================================================
+# Disease-state template: Essential Hypertension
+# ILLUSTRATIVE PLACEHOLDERS — populate from a current SLR before use.
+# =============================================================================
+disease: Essential Hypertension
+last_reviewed: "TBD"
+reviewed_by: "TBD"
+
+physiological_limits:
+  SYSBP: {unit: "mmHg", min: 60, max: 260}
+  DIABP: {unit: "mmHg", min: 30, max: 160}
+
+inclusion_criteria:
+  SYSBP: {min: 140, max: 180}
+  AGE:   {min: 18, max: 85}
+
+max_abs_change:
+  SYSBP: 60
+  DIABP: 40
+
+expected_placebo_response:
+  SYSBP: {min: -10, max: 2}
+
+competitive_landscape:
+  endpoint: SYSBP
+  direction: lower_is_better
+  plausible_effect_range: {min: -25, max: 2}
+  minimal_clinically_important_difference: -3
+  target_product_profile: {base_case: -6, upside: -10}
+  benchmarks:
+    - {class: ACE inhibitors / ARBs (monotherapy), min: -10, max: -5, source: "TBD - SLR"}
+    - {class: Calcium channel blockers,            min: -11, max: -6, source: "TBD - SLR"}
+    - {class: Aldosterone synthase inhibitors,     min: -12, max: -5, source: "TBD - SLR"}
+
+aesi:
+  - {term: Hyperkalaemia, background_rate_max: 0.02, expected_with: [Aldosterone synthase inhibitors, ACE inhibitors / ARBs (monotherapy)]}
+  - {term: Peripheral oedema, background_rate_max: 0.03, expected_with: [Calcium channel blockers]}

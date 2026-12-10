@@ -1,0 +1,152 @@
+# =============================================================================
+# Machine-readable Statistical Analysis Plan (SAP) — STUDY-001
+# -----------------------------------------------------------------------------
+# This file is the single source of truth for BOTH the Python production
+# programs and the independent R QC (double-programming) implementation.
+# Any change requires a version bump + change log entry + peer review (see
+# docs/peer_review_sop.md).
+# =============================================================================
+study:
+  id: STUDY-001
+  title: >-
+    A 24-Week, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group
+    Study of DRUG-X as Add-on to Metformin in Adults with Type 2 Diabetes
+  phase: "3"
+  therapeutic_area: type2_diabetes        # -> config/disease_states/type2_diabetes.yaml
+  mechanism_class: SGLT2 inhibitors        # used for competitive-landscape positioning
+  sap_version: "1.0"
+  sap_date: "2026-11-30"
+
+treatments:
+  variable: TRT01P
+  reference: Placebo
+  arms: ["Placebo", "DRUG-X 5 mg", "DRUG-X 10 mg"]
+
+populations:
+  FAS: {flag: ITTFL, label: "Full Analysis Set"}
+  SAF: {flag: SAFFL, label: "Safety Analysis Set"}
+  PPS: {flag: PPROTFL, label: "Per-Protocol Set"}
+
+alpha: 0.05
+ci_level: 0.95
+
+# Multiplicity: families are tested in order. Within a family the stated
+# adjustment is applied; a hypothesis in a later family is testable only if
+# the same comparison (dose vs placebo) was rejected in the previous family.
+multiplicity:
+  families:
+    - name: primary
+      method: hochberg
+      analyses: [EFF-01]
+    - name: key_secondary
+      method: hochberg
+      analyses: [EFF-03, EFF-05]
+
+analyses:
+  - id: EFF-01
+    title: Change from Baseline in HbA1c (%) at Week 24 — MMRM
+    role: primary
+    type: mmrm
+    dataset: ADLB
+    population: FAS
+    paramcd: HBA1C
+    response: CHG
+    baseline: BASE
+    visit_var: AVISIT
+    visits: ["Week 6", "Week 12", "Week 18", "Week 24"]
+    target_visit: "Week 24"
+    categorical_covariates: [REGION]
+    covariance: unstructured
+    df_method: residual
+    estimand:
+      population: Adults with T2D inadequately controlled on metformin (FAS)
+      variable: Change from baseline in HbA1c at Week 24
+      intercurrent_events:
+        treatment_discontinuation: hypothetical (MAR via MMRM)
+        rescue_medication: treatment policy
+      summary_measure: Difference in LS mean change (DRUG-X minus placebo)
+
+  - id: EFF-02
+    title: Change from Baseline in HbA1c (%) at Week 24 — ANCOVA, Observed Cases (sensitivity)
+    role: sensitivity
+    type: ancova
+    dataset: ADLB
+    population: FAS
+    paramcd: HBA1C
+    response: CHG
+    visit_var: AVISIT
+    target_visit: "Week 24"
+    continuous_covariates: [BASE]
+    categorical_covariates: [REGION]
+
+  - id: EFF-03
+    title: Proportion Achieving HbA1c < 7.0% at Week 24 — Logistic Regression (NRI)
+    role: key_secondary
+    type: logistic
+    dataset: ADLB
+    population: FAS
+    paramcd: HBA1C
+    visit_var: AVISIT
+    target_visit: "Week 24"
+    responder_flag: CRIT1FL
+    missing_strategy: non_responder
+    continuous_covariates: [BASE]
+    categorical_covariates: [REGION]
+
+  - id: EFF-04
+    title: Time to Glycemic Rescue — Cox PH (stratified by region) and Kaplan-Meier
+    role: supportive
+    type: cox_km
+    dataset: ADTTE
+    population: FAS
+    paramcd: TTRESC
+    strata: [REGION]
+
+  - id: EFF-05
+    title: Change from Baseline in Fasting Plasma Glucose (mg/dL) at Week 24 — MMRM
+    role: key_secondary
+    type: mmrm
+    dataset: ADLB
+    population: FAS
+    paramcd: FPG
+    response: CHG
+    baseline: BASE
+    visit_var: AVISIT
+    visits: ["Week 6", "Week 12", "Week 18", "Week 24"]
+    target_visit: "Week 24"
+    categorical_covariates: [REGION]
+    covariance: unstructured
+    df_method: residual
+
+  - id: SAF-01
+    title: Overview of Treatment-Emergent Adverse Events
+    role: safety
+    type: ae_overview
+    dataset: ADAE
+    population: SAF
+
+  - id: SAF-02
+    title: TEAEs by System Organ Class and Preferred Term
+    role: safety
+    type: ae_soc_pt
+    dataset: ADAE
+    population: SAF
+
+  - id: DEM-01
+    title: Demographic and Baseline Characteristics
+    role: descriptive
+    type: demographics
+    dataset: ADSL
+    population: FAS
+    continuous: [AGE, BMIBL, WEIGHTBL, HBA1CBL, FPGBL]
+    categorical: [AGEGR1, SEX, RACE, REGION]
+
+# Double-programming (Python production vs R QC) comparison tolerances.
+qc:
+  default_tolerance: {abs: 1.0e-6, rel: 1.0e-6}
+  overrides:
+    mmrm: {abs: 1.0e-3, rel: 1.0e-3}      # iterative REML optimisers
+    cox_km: {abs: 1.0e-5, rel: 1.0e-5}
+
+reporting:
+  decimals: {estimate: 2, se: 3, pvalue: 4, pct: 1}

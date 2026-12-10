@@ -1,0 +1,36 @@
+# =============================================================================
+# Disease-state template: Advanced Non-Small Cell Lung Cancer (NSCLC)
+# ILLUSTRATIVE PLACEHOLDERS — populate from a current SLR before use.
+# =============================================================================
+disease: Advanced Non-Small Cell Lung Cancer
+last_reviewed: "TBD"
+reviewed_by: "TBD"
+
+physiological_limits:
+  SLD:  {unit: "mm", min: 10, max: 1000}     # sum of longest diameters (RECIST 1.1)
+  ECOG: {unit: "score", min: 0, max: 5}
+
+inclusion_criteria:
+  ECOG: {min: 0, max: 1}
+  AGE:  {min: 18, max: 120}
+
+max_abs_change:
+  SLD: 500
+
+expected_placebo_response: {}
+
+competitive_landscape:
+  endpoint: OS_HR
+  direction: lower_is_better
+  plausible_effect_range: {min: 0.3, max: 1.3}
+  minimal_clinically_important_difference: 0.85
+  target_product_profile: {base_case: 0.75, upside: 0.65}
+  benchmarks:
+    - {class: "PD-1/PD-L1 monotherapy (1L, PD-L1 high)", min: 0.55, max: 0.75, source: "TBD - SLR"}
+    - {class: PD-1 + chemotherapy (1L),                min: 0.50, max: 0.80, source: "TBD - SLR"}
+    - {class: Docetaxel-based (2L comparator),         min: 0.85, max: 1.05, source: "TBD - SLR"}
+
+aesi:
+  - {term: Pneumonitis, background_rate_max: 0.02, expected_with: [PD-1/PD-L1 inhibitors]}
+  - {term: Hypothyroidism, background_rate_max: 0.02, expected_with: [PD-1/PD-L1 inhibitors]}
+  - {term: Neutropenia, background_rate_max: 0.05, expected_with: [Chemotherapy]}

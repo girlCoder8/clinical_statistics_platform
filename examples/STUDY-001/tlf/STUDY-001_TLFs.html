@@ -1,0 +1,643 @@
+<html><head><meta charset='utf-8'><title>STUDY-001 TLFs</title><style>body{font-family:Courier New,monospace;font-size:12px;margin:2em}table{border-collapse:collapse;margin:0.5em 0 0.3em}th{border-top:1px solid #000;border-bottom:1px solid #000;padding:3px 10px;text-align:center}td{padding:2px 10px;white-space:pre}tr:last-child td{border-bottom:1px solid #000}.t{font-weight:bold;text-align:center}.f{font-size:11px;color:#333}</style></head><body>
+<div class='t'>STUDY-001<br>Table 14.2.1<br>Change from Baseline in HbA1c (%) at Week 24 — MMRM<br>Full Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Treatment</th>
+      <th>N</th>
+      <th>LS Mean (SE)</th>
+      <th>Difference vs Placebo (95% CI)</th>
+      <th>p-value</th>
+      <th>Adjusted p-value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Placebo</td>
+      <td>115</td>
+      <td>-0.32 (0.041)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>DRUG-X 5 mg</td>
+      <td>117</td>
+      <td>-0.80 (0.041)</td>
+      <td>-0.48 (-0.59, -0.36)</td>
+      <td>&lt;0.0001</td>
+      <td>&lt;0.0001</td>
+    </tr>
+    <tr>
+      <td>DRUG-X 10 mg</td>
+      <td>113</td>
+      <td>-1.11 (0.042)</td>
+      <td>-0.79 (-0.90, -0.67)</td>
+      <td>&lt;0.0001</td>
+      <td>&lt;0.0001</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>MMRM with unstructured covariance (REML); fixed effects treatment-by-visit, baseline-by-visit and REGION.</div><div class='f'>Analysis ID: EFF-01. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+<div class='t'>STUDY-001<br>Table 14.2.2<br>Change from Baseline in HbA1c (%) at Week 24 — ANCOVA, Observed Cases (sensitivity)<br>Full Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Treatment</th>
+      <th>N</th>
+      <th>LS Mean (SE)</th>
+      <th>Difference vs Placebo (95% CI)</th>
+      <th>p-value</th>
+      <th>Adjusted p-value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Placebo</td>
+      <td>107</td>
+      <td>-0.33 (0.041)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>DRUG-X 5 mg</td>
+      <td>107</td>
+      <td>-0.81 (0.041)</td>
+      <td>-0.48 (-0.59, -0.36)</td>
+      <td>&lt;0.0001</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>DRUG-X 10 mg</td>
+      <td>104</td>
+      <td>-1.11 (0.042)</td>
+      <td>-0.78 (-0.90, -0.67)</td>
+      <td>&lt;0.0001</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>Analysis ID: EFF-02. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+<div class='t'>STUDY-001<br>Table 14.2.3<br>Proportion Achieving HbA1c &lt; 7.0% at Week 24 — Logistic Regression (NRI)<br>Full Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Treatment</th>
+      <th>Responders n/N (%)</th>
+      <th>Odds Ratio (95% CI)</th>
+      <th>p-value</th>
+      <th>Adjusted p-value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Placebo</td>
+      <td>6/120 (5.0%)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>DRUG-X 5 mg</td>
+      <td>22/120 (18.3%)</td>
+      <td>7.79 (2.65, 22.90)</td>
+      <td>0.0002</td>
+      <td>0.0002</td>
+    </tr>
+    <tr>
+      <td>DRUG-X 10 mg</td>
+      <td>34/117 (29.1%)</td>
+      <td>32.26 (10.32, 100.86)</td>
+      <td>&lt;0.0001</td>
+      <td>&lt;0.0001</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>Subjects with missing response at the target visit are counted as non-responders.</div><div class='f'>Analysis ID: EFF-03. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+<div class='t'>STUDY-001<br>Table 14.2.4<br>Time to Glycemic Rescue — Cox PH (stratified by region) and Kaplan-Meier<br>Full Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Treatment</th>
+      <th>Events/N</th>
+      <th>KM Median, days (95% CI)</th>
+      <th>Hazard Ratio (95% CI)</th>
+      <th>Stratified log-rank p</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Placebo</td>
+      <td>58/120</td>
+      <td>153 (111, NE)</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>DRUG-X 5 mg</td>
+      <td>42/120</td>
+      <td>NE (NE, NE)</td>
+      <td>0.63 (0.43, 0.95)</td>
+      <td>0.0206</td>
+    </tr>
+    <tr>
+      <td>DRUG-X 10 mg</td>
+      <td>33/117</td>
+      <td>NE (NE, NE)</td>
+      <td>0.49 (0.32, 0.75)</td>
+      <td>0.0006</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>Analysis ID: EFF-04. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+<div class='t'>STUDY-001<br>Table 14.2.5<br>Change from Baseline in Fasting Plasma Glucose (mg/dL) at Week 24 — MMRM<br>Full Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Treatment</th>
+      <th>N</th>
+      <th>LS Mean (SE)</th>
+      <th>Difference vs Placebo (95% CI)</th>
+      <th>p-value</th>
+      <th>Adjusted p-value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Placebo</td>
+      <td>115</td>
+      <td>-3.02 (1.686)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>DRUG-X 5 mg</td>
+      <td>117</td>
+      <td>-22.68 (1.684)</td>
+      <td>-19.66 (-24.33, -14.98)</td>
+      <td>&lt;0.0001</td>
+      <td>&lt;0.0001</td>
+    </tr>
+    <tr>
+      <td>DRUG-X 10 mg</td>
+      <td>113</td>
+      <td>-28.73 (1.718)</td>
+      <td>-25.71 (-30.42, -21.00)</td>
+      <td>&lt;0.0001</td>
+      <td>&lt;0.0001</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>MMRM with unstructured covariance (REML); fixed effects treatment-by-visit, baseline-by-visit and REGION.</div><div class='f'>Analysis ID: EFF-05. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+<div class='t'>STUDY-001<br>Table 14.3.1<br>Overview of Treatment-Emergent Adverse Events<br>Safety Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Placebo</th>
+      <th>DRUG-X 5 mg</th>
+      <th>DRUG-X 10 mg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Any TEAE</td>
+      <td>34 (28.3%)</td>
+      <td>42 (35.0%)</td>
+      <td>55 (47.0%)</td>
+    </tr>
+    <tr>
+      <td>Any serious TEAE</td>
+      <td>1 (0.8%)</td>
+      <td>2 (1.7%)</td>
+      <td>1 (0.9%)</td>
+    </tr>
+    <tr>
+      <td>Any drug-related TEAE</td>
+      <td>8 (6.7%)</td>
+      <td>19 (15.8%)</td>
+      <td>27 (23.1%)</td>
+    </tr>
+    <tr>
+      <td>Any severe TEAE</td>
+      <td>4 (3.3%)</td>
+      <td>3 (2.5%)</td>
+      <td>3 (2.6%)</td>
+    </tr>
+    <tr>
+      <td>TEAE leading to study drug discontinuation</td>
+      <td>0 (0.0%)</td>
+      <td>3 (2.5%)</td>
+      <td>0 (0.0%)</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>Analysis ID: SAF-01. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+<div class='t'>STUDY-001<br>Table 14.3.2<br>TEAEs by System Organ Class and Preferred Term<br>Safety Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Placebo</th>
+      <th>DRUG-X 5 mg</th>
+      <th>DRUG-X 10 mg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Infections and infestations</td>
+      <td>15 (12.5%)</td>
+      <td>16 (13.3%)</td>
+      <td>27 (23.1%)</td>
+    </tr>
+    <tr>
+      <td>Nasopharyngitis</td>
+      <td>13 (10.8%)</td>
+      <td>8 (6.7%)</td>
+      <td>12 (10.3%)</td>
+    </tr>
+    <tr>
+      <td>Urinary tract infection</td>
+      <td>1 (0.8%)</td>
+      <td>6 (5.0%)</td>
+      <td>10 (8.5%)</td>
+    </tr>
+    <tr>
+      <td>Genital infection fungal</td>
+      <td>1 (0.8%)</td>
+      <td>2 (1.7%)</td>
+      <td>6 (5.1%)</td>
+    </tr>
+    <tr>
+      <td>Gastrointestinal disorders</td>
+      <td>12 (10.0%)</td>
+      <td>13 (10.8%)</td>
+      <td>12 (10.3%)</td>
+    </tr>
+    <tr>
+      <td>Diarrhoea</td>
+      <td>6 (5.0%)</td>
+      <td>7 (5.8%)</td>
+      <td>8 (6.8%)</td>
+    </tr>
+    <tr>
+      <td>Nausea</td>
+      <td>6 (5.0%)</td>
+      <td>6 (5.0%)</td>
+      <td>4 (3.4%)</td>
+    </tr>
+    <tr>
+      <td>Nervous system disorders</td>
+      <td>6 (5.0%)</td>
+      <td>13 (10.8%)</td>
+      <td>13 (11.1%)</td>
+    </tr>
+    <tr>
+      <td>Headache</td>
+      <td>5 (4.2%)</td>
+      <td>10 (8.3%)</td>
+      <td>10 (8.5%)</td>
+    </tr>
+    <tr>
+      <td>Dizziness</td>
+      <td>1 (0.8%)</td>
+      <td>3 (2.5%)</td>
+      <td>3 (2.6%)</td>
+    </tr>
+    <tr>
+      <td>Metabolism and nutrition disorders</td>
+      <td>3 (2.5%)</td>
+      <td>2 (1.7%)</td>
+      <td>7 (6.0%)</td>
+    </tr>
+    <tr>
+      <td>Hypoglycaemia</td>
+      <td>3 (2.5%)</td>
+      <td>2 (1.7%)</td>
+      <td>7 (6.0%)</td>
+    </tr>
+    <tr>
+      <td>Renal and urinary disorders</td>
+      <td>1 (0.8%)</td>
+      <td>4 (3.3%)</td>
+      <td>3 (2.6%)</td>
+    </tr>
+    <tr>
+      <td>Pollakiuria</td>
+      <td>1 (0.8%)</td>
+      <td>4 (3.3%)</td>
+      <td>3 (2.6%)</td>
+    </tr>
+    <tr>
+      <td>Vascular disorders</td>
+      <td>0 (0.0%)</td>
+      <td>3 (2.5%)</td>
+      <td>2 (1.7%)</td>
+    </tr>
+    <tr>
+      <td>Hypotension</td>
+      <td>0 (0.0%)</td>
+      <td>3 (2.5%)</td>
+      <td>2 (1.7%)</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>Analysis ID: SAF-02. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+<div class='t'>STUDY-001<br>Table 14.1.1<br>Demographic and Baseline Characteristics<br>Full Analysis Set</div>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Characteristic</th>
+      <th>Placebo</th>
+      <th>DRUG-X 5 mg</th>
+      <th>DRUG-X 10 mg</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AGE</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>n</td>
+      <td>120</td>
+      <td>120</td>
+      <td>117</td>
+      <td>357</td>
+    </tr>
+    <tr>
+      <td>Mean (SD)</td>
+      <td>56.9 (9.95)</td>
+      <td>56.1 (8.85)</td>
+      <td>56.5 (10.06)</td>
+      <td>56.5 (9.61)</td>
+    </tr>
+    <tr>
+      <td>Median</td>
+      <td>57.0</td>
+      <td>56.5</td>
+      <td>56.0</td>
+      <td>57.0</td>
+    </tr>
+    <tr>
+      <td>Min, Max</td>
+      <td>33.0, 76.0</td>
+      <td>32.0, 80.0</td>
+      <td>28.0, 76.0</td>
+      <td>28.0, 80.0</td>
+    </tr>
+    <tr>
+      <td>BMIBL</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>n</td>
+      <td>120</td>
+      <td>120</td>
+      <td>117</td>
+      <td>357</td>
+    </tr>
+    <tr>
+      <td>Mean (SD)</td>
+      <td>31.5 (5.19)</td>
+      <td>31.6 (4.93)</td>
+      <td>31.6 (4.83)</td>
+      <td>31.6 (4.97)</td>
+    </tr>
+    <tr>
+      <td>Median</td>
+      <td>31.6</td>
+      <td>31.9</td>
+      <td>31.6</td>
+      <td>31.6</td>
+    </tr>
+    <tr>
+      <td>Min, Max</td>
+      <td>20.0, 42.5</td>
+      <td>21.4, 42.8</td>
+      <td>20.7, 45.8</td>
+      <td>20.0, 45.8</td>
+    </tr>
+    <tr>
+      <td>WEIGHTBL</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>n</td>
+      <td>120</td>
+      <td>120</td>
+      <td>117</td>
+      <td>357</td>
+    </tr>
+    <tr>
+      <td>Mean (SD)</td>
+      <td>92.5 (18.61)</td>
+      <td>89.7 (16.48)</td>
+      <td>91.4 (17.48)</td>
+      <td>91.2 (17.53)</td>
+    </tr>
+    <tr>
+      <td>Median</td>
+      <td>90.2</td>
+      <td>89.6</td>
+      <td>91.8</td>
+      <td>90.0</td>
+    </tr>
+    <tr>
+      <td>Min, Max</td>
+      <td>49.8, 139.6</td>
+      <td>50.9, 144.8</td>
+      <td>55.2, 135.9</td>
+      <td>49.8, 144.8</td>
+    </tr>
+    <tr>
+      <td>HBA1CBL</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>n</td>
+      <td>120</td>
+      <td>120</td>
+      <td>117</td>
+      <td>357</td>
+    </tr>
+    <tr>
+      <td>Mean (SD)</td>
+      <td>8.2 (0.74)</td>
+      <td>8.4 (0.77)</td>
+      <td>8.5 (0.76)</td>
+      <td>8.4 (0.76)</td>
+    </tr>
+    <tr>
+      <td>Median</td>
+      <td>8.1</td>
+      <td>8.4</td>
+      <td>8.4</td>
+      <td>8.3</td>
+    </tr>
+    <tr>
+      <td>Min, Max</td>
+      <td>7.0, 10.1</td>
+      <td>7.0, 10.1</td>
+      <td>7.1, 10.2</td>
+      <td>7.0, 10.2</td>
+    </tr>
+    <tr>
+      <td>FPGBL</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>n</td>
+      <td>120</td>
+      <td>120</td>
+      <td>117</td>
+      <td>357</td>
+    </tr>
+    <tr>
+      <td>Mean (SD)</td>
+      <td>190.8 (31.22)</td>
+      <td>192.5 (33.46)</td>
+      <td>195.2 (32.60)</td>
+      <td>192.8 (32.40)</td>
+    </tr>
+    <tr>
+      <td>Median</td>
+      <td>189.5</td>
+      <td>190.5</td>
+      <td>192.0</td>
+      <td>191.0</td>
+    </tr>
+    <tr>
+      <td>Min, Max</td>
+      <td>109.0, 272.0</td>
+      <td>130.0, 291.0</td>
+      <td>110.0, 264.0</td>
+      <td>109.0, 291.0</td>
+    </tr>
+    <tr>
+      <td>AGEGR1</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>&lt;65</td>
+      <td>89 (74.2%)</td>
+      <td>105 (87.5%)</td>
+      <td>88 (75.2%)</td>
+      <td>282 (79.0%)</td>
+    </tr>
+    <tr>
+      <td>&gt;=65</td>
+      <td>31 (25.8%)</td>
+      <td>15 (12.5%)</td>
+      <td>29 (24.8%)</td>
+      <td>75 (21.0%)</td>
+    </tr>
+    <tr>
+      <td>SEX</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>F</td>
+      <td>52 (43.3%)</td>
+      <td>58 (48.3%)</td>
+      <td>54 (46.2%)</td>
+      <td>164 (45.9%)</td>
+    </tr>
+    <tr>
+      <td>M</td>
+      <td>68 (56.7%)</td>
+      <td>62 (51.7%)</td>
+      <td>63 (53.8%)</td>
+      <td>193 (54.1%)</td>
+    </tr>
+    <tr>
+      <td>RACE</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>ASIAN</td>
+      <td>45 (37.5%)</td>
+      <td>62 (51.7%)</td>
+      <td>38 (32.5%)</td>
+      <td>145 (40.6%)</td>
+    </tr>
+    <tr>
+      <td>BLACK OR AFRICAN AMERICAN</td>
+      <td>15 (12.5%)</td>
+      <td>5 (4.2%)</td>
+      <td>10 (8.5%)</td>
+      <td>30 (8.4%)</td>
+    </tr>
+    <tr>
+      <td>OTHER</td>
+      <td>4 (3.3%)</td>
+      <td>3 (2.5%)</td>
+      <td>5 (4.3%)</td>
+      <td>12 (3.4%)</td>
+    </tr>
+    <tr>
+      <td>WHITE</td>
+      <td>56 (46.7%)</td>
+      <td>50 (41.7%)</td>
+      <td>64 (54.7%)</td>
+      <td>170 (47.6%)</td>
+    </tr>
+    <tr>
+      <td>REGION</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Asia</td>
+      <td>33 (27.5%)</td>
+      <td>37 (30.8%)</td>
+      <td>24 (20.5%)</td>
+      <td>94 (26.3%)</td>
+    </tr>
+    <tr>
+      <td>Europe</td>
+      <td>46 (38.3%)</td>
+      <td>33 (27.5%)</td>
+      <td>41 (35.0%)</td>
+      <td>120 (33.6%)</td>
+    </tr>
+    <tr>
+      <td>North America</td>
+      <td>41 (34.2%)</td>
+      <td>50 (41.7%)</td>
+      <td>52 (44.4%)</td>
+      <td>143 (40.1%)</td>
+    </tr>
+  </tbody>
+</table>
+<div class='f'>Analysis ID: DEM-01. Source: /home/claude/clinical-stats-platform/outputs/python/results.csv. Generated 2026-12-10 16:52 UTC by csp.</div><hr>
+</body></html>
